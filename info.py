@@ -39,7 +39,7 @@ def parse_size_to_bytes(value: str, default: int = 0) -> int:
 SESSION = environ.get('SESSION', 'Media_search')
 API_ID = int(environ.get('API_ID', '28390522'))
 API_HASH = environ.get('API_HASH', 'bb6e4438855b6c9ac8d9f0d999a664c4')
-BOT_TOKEN = environ.get('BOT_TOKEN', '8627582266:AAHgTO-eh87dDxy5wIHCcB9TaN9asm8FBwI')
+BOT_TOKEN = environ.get('BOT_TOKEN', '8627582266:AAFNK5OF3uh4nnji3falWqy6m0dhHaWC-Gs')
 
 # Keep-Alive URL
 KEEP_ALIVE_URL = environ.get("KEEP_ALIVE_URL", "https://burning-brittney-leech2-3bc21fb5.koyeb.app/")  # <-- Add this line
